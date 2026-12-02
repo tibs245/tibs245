@@ -131,6 +131,11 @@
             passer à l’action. Le numérique et l’IA élargissent les possibilités
             ; l’expérience aide à choisir celles qui ont du sens.
           </p>
+          <p class="hero-engagement">
+            En parallèle de MyGameMaster, je m’engage auprès de
+            <a href="#coop-hauts-pres">La Coop des Hauts Prés</a> pour une
+            alimentation bio et de proximité.
+          </p>
           <div class="actions">
             <a class="button primary" href="#contact"
               >Être accompagné <span aria-hidden="true">↗</span></a
@@ -147,32 +152,66 @@
           class="studio-visual"
           aria-label="Les projets actuels de Thibault Barske"
         >
-          <div class="studio-top">
-            <span class="dot"></span> L’ATELIER / PROJETS EN COURS
-            <span aria-hidden="true">↗</span>
-          </div>
-          <div class="studio-main">
-            <div class="studio-orbit" aria-hidden="true">
-              <svg viewBox="0 0 300 280">
-                <circle cx="150" cy="140" r="115" />
-                <circle cx="150" cy="140" r="92" stroke-dasharray="2 7" />
-                <path
-                  d="M150 55 231 114 200 210H100L69 114Z M150 55 107 120H193L150 174 107 120 100 210 150 174 200 210 193 120 231 114 M69 114 107 120"
-                />
-                <path
-                  class="orbit-axis"
-                  d="M10 140H45 M255 140H290 M150 0V25 M150 255V280"
-                />
-                <text x="150" y="150" text-anchor="middle">20</text></svg
-              ><span class="orbit-star star-one">✳</span
-              ><span class="orbit-star star-two">+</span>
-            </div>
-            <span class="studio-label">MON PARI ENTREPRENEURIAL</span>
-            <h2>MyGameMaster<span>.fr</span></h2>
-            <p>Des histoires à vivre.<br />Des mondes à explorer.</p>
-            <a href="#mygamemaster" class="studio-link"
-              >Entrer dans le projet <span aria-hidden="true">↗</span></a
+          <div class="studio-deck">
+            <button type="button" class="studio-switch" hidden>
+              <span class="studio-switch-name"></span>
+              <span aria-hidden="true">⇄</span>
+            </button>
+            <section
+              class="studio-card studio-card--game"
+              data-project-card="game"
             >
+              <div class="studio-top">
+                <span class="dot"></span> PROJET PRINCIPAL
+                <span aria-hidden="true">↗</span>
+              </div>
+              <div class="studio-main">
+                <div class="studio-orbit" aria-hidden="true">
+                  <svg viewBox="0 0 300 280">
+                    <circle cx="150" cy="140" r="115" />
+                    <circle cx="150" cy="140" r="92" stroke-dasharray="2 7" />
+                    <path
+                      d="M150 55 231 114 200 210H100L69 114Z M150 55 107 120H193L150 174 107 120 100 210 150 174 200 210 193 120 231 114 M69 114 107 120"
+                    />
+                    <path
+                      class="orbit-axis"
+                      d="M10 140H45 M255 140H290 M150 0V25 M150 255V280"
+                    />
+                    <text x="150" y="150" text-anchor="middle">20</text></svg
+                  ><span class="orbit-star star-one">✳</span
+                  ><span class="orbit-star star-two">+</span>
+                </div>
+                <h2>MyGameMaster<span>.fr</span></h2>
+                <p>Des histoires à vivre.<br />Des mondes à explorer.</p>
+                <a href="#mygamemaster" class="studio-link"
+                  >Entrer dans le projet <span aria-hidden="true">↗</span></a
+                >
+              </div>
+            </section>
+            <section
+              class="studio-card studio-card--coop"
+              data-project-card="coop"
+            >
+              <div class="studio-top">
+                <span class="dot"></span> ENGAGEMENT COOPÉRATIF
+              </div>
+              <div class="studio-main">
+                <div class="studio-orbit studio-coop-art" aria-hidden="true">
+                  <img
+                    class="coop-mark"
+                    src="assets/coop-hauts-pres-logo.png"
+                    alt=""
+                    width="560"
+                    height="583"
+                  />
+                </div>
+                <h2>La Coop des Hauts Prés</h2>
+                <p>Producteurs et habitants autour du bio de proximité.</p>
+                <a href="#coop-hauts-pres" class="studio-link"
+                  >Découvrir le projet <span aria-hidden="true">↗</span></a
+                >
+              </div>
+            </section>
           </div>
           <a href="#scrumia" class="studio-bottom"
             ><span class="studio-asterisk" aria-hidden="true">✳</span
@@ -181,7 +220,7 @@
               ><b>ScrumIA <span>· Open source</span></b></span
             ><span class="studio-bottom-arrow" aria-hidden="true">↗</span></a
           >
-          <div class="studio-handnote">Des idées. Du travail. Du concret.</div>
+          <p class="studio-handnote">Des idées. Du travail. Du concret.</p>
         </aside>
       </section>
       <section
@@ -333,11 +372,12 @@
           <div class="section-heading horizontal">
             <div>
               <span class="eyebrow">02 / LA PREUVE PAR LES PROJETS</span>
-              <h2>Des convictions.<br />Des produits qui prennent vie.</h2>
+              <h2>Des convictions.<br />Des projets qui prennent vie.</h2>
             </div>
             <p>
-              Mes propres projets nourrissent l’accompagnement : les décisions,
-              les essais et les apprentissages restent ancrés dans la pratique.
+              Les projets que je porte et ceux auxquels je contribue nourrissent
+              mon accompagnement. J’y apprends à décider, à essayer et à avancer
+              avec les personnes qui les font vivre.
             </p>
           </div>
           <article id="mygamemaster" class="featured-project reveal">
@@ -465,6 +505,128 @@
                   ></span
                 ><span class="art-label">ILLUSTRATION D’UNIVERS</span>
               </div>
+            </div>
+          </article>
+          <article id="coop-hauts-pres" class="coop-project reveal">
+            <div class="coop-copy">
+              <div class="coop-kicker">
+                <span class="dot"></span> ENGAGEMENT COOPÉRATIF
+              </div>
+              <h3>La Coop des Hauts Prés</h3>
+              <p class="coop-title">
+                Le bio de proximité se construit ensemble.
+              </p>
+              <p>
+                À Val-de-Reuil, la Coop rapproche les habitants de celles et
+                ceux qui produisent près de chez eux. On y travaille ensemble
+                pour rendre des produits bio, locaux et variés plus accessibles
+                et soutenir les producteurs. Cet engagement de terrain prolonge
+                ce que j’aime dans le numérique : partir de besoins concrets et
+                construire avec les personnes concernées.
+              </p>
+              <a
+                class="button coop-button"
+                href="https://lacoopdeshautspres.fr/"
+                >Découvrir la Coop <span aria-hidden="true">↗</span></a
+              >
+            </div>
+            <div class="coop-art">
+              <button
+                class="coop-motion"
+                type="button"
+                aria-label="Pause des abeilles"
+                hidden
+              >
+                <svg
+                  viewBox="0 0 24 24"
+                  fill="currentColor"
+                  aria-hidden="true"
+                  focusable="false"
+                >
+                  <path d="M6 4h4v16H6zm8 0h4v16h-4z" />
+                  <path d="M7 3.5 20 12 7 20.5z" />
+                </svg>
+                <span>Pause</span>
+              </button>
+              <img
+                class="coop-mark"
+                src="assets/coop-hauts-pres-logo.png"
+                alt=""
+                width="560"
+                height="583"
+              />
+              <svg
+                class="coop-bees"
+                viewBox="0 0 600 500"
+                focusable="false"
+                aria-hidden="true"
+              >
+                <defs>
+                  <symbol id="coop-bee" viewBox="0 0 50 36">
+                    <g
+                      fill="none"
+                      stroke="#49382a"
+                      stroke-width="2"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    >
+                      <path
+                        fill="#fff7e8"
+                        d="M17 15C4 9 9 1 16 5c5 2 6 6 8 9M26 13C24 3 31 0 34 6c2 4-1 7-4 9"
+                      />
+                      <path
+                        fill="#d9a13b"
+                        d="M10 21c1-6 8-9 16-8 9 1 14 6 12 11-2 6-10 8-18 6-7-1-11-5-10-9Z"
+                      />
+                      <path
+                        d="M18 14c-1 5-1 10 1 16m7-17c-1 6 0 12 2 17M38 22l6-2M9 20l-4-4M10 18l-2-6"
+                      />
+                    </g>
+                  </symbol>
+                </defs>
+                <use
+                  href="#coop-bee"
+                  width="42"
+                  height="30"
+                  transform="translate(77 66) rotate(-17)"
+                />
+                <use
+                  href="#coop-bee"
+                  width="32"
+                  height="23"
+                  transform="translate(477 62) rotate(14)"
+                />
+                <use
+                  href="#coop-bee"
+                  width="42"
+                  height="30"
+                  transform="translate(521 161) rotate(-12)"
+                />
+                <use
+                  href="#coop-bee"
+                  width="36"
+                  height="26"
+                  transform="translate(48 238) rotate(16)"
+                />
+                <use
+                  href="#coop-bee"
+                  width="37"
+                  height="27"
+                  transform="translate(504 313) rotate(17)"
+                />
+                <use
+                  href="#coop-bee"
+                  width="39"
+                  height="28"
+                  transform="translate(74 408) rotate(-22)"
+                />
+                <use
+                  href="#coop-bee"
+                  width="32"
+                  height="23"
+                  transform="translate(440 452) rotate(-9)"
+                />
+              </svg>
             </div>
           </article>
           <article id="scrumia" class="scrumia-project reveal">
